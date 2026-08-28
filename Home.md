@@ -1,2 +1,14 @@
-Bem-vindo a Wiki do meu canal
-* [Minhas fotos de perfil](https://github.com/Nuuyzinho/Nuuyzinho-wiki/wiki/minhas-fotos-de-perfil)
+> [!NOTE]
+> Este bloco terá um fundo azul claro.
+
+> [!TIP]
+> Este bloco terá um fundo verde claro.
+
+> [!IMPORTANT]
+> Este bloco terá um fundo roxo claro.
+
+> [!WARNING]
+> Este bloco terá um fundo amarelo/laranja claro.
+
+> [!CAUTION]
+> Este bloco terá um fundo vermelho claro.
